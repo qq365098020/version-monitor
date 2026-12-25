@@ -8,14 +8,14 @@
   },
   "latest": {
     "version": "1.2.1",
-    "date": "2026-12-23",
-    "installer": "DoubaoIME_Installer_1.2.1.9_release.exe",
-    "href": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.9_release.exe"
+    "date": "2026-12-25",
+    "installer": "DoubaoIME_Installer_1.2.1.12_release.exe",
+    "href": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.12_release.exe"
   },
-  "lastCheckedAt": "2026-12-25T01:01:42.615Z",
+  "lastCheckedAt": "2026-12-25T09:48:58.015Z",
   "verification": "complete_playwright_chromium",
   "candidateChangeRelativeToBaseline": true,
-  "firstSeenThisRun": false,
+  "firstSeenThisRun": true,
   "history": [
     {
       "key": "0.9.2|2026-10-10|DoubaoIME_Installer_0.9.2.7_release.exe",
@@ -74,6 +74,13 @@
       "date": "2026-12-23",
       "installer": "DoubaoIME_Installer_1.2.1.9_release.exe",
       "firstSeenAt": "2026-12-23T20:24:38.838Z"
+    },
+    {
+      "key": "1.2.1|2026-12-25|DoubaoIME_Installer_1.2.1.12_release.exe",
+      "version": "1.2.1",
+      "date": "2026-12-25",
+      "installer": "DoubaoIME_Installer_1.2.1.12_release.exe",
+      "firstSeenAt": "2026-12-25T09:48:58.015Z"
     }
   ]
 }
