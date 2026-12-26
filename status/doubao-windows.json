@@ -12,7 +12,7 @@
     "installer": "DoubaoIME_Installer_1.2.1.12_release.exe",
     "href": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.12_release.exe"
   },
-  "lastCheckedAt": "2026-12-26T00:50:17.405Z",
+  "lastCheckedAt": "2026-12-26T09:21:26.548Z",
   "verification": "complete_playwright_chromium",
   "candidateChangeRelativeToBaseline": true,
   "firstSeenThisRun": false,
